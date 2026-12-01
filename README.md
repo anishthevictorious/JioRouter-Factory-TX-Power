@@ -25,8 +25,8 @@ The tool **never flashes anything**. Flashing is done by you, from U-Boot.
 - For SSH dump: `paramiko`
 
 ```
-sudo apt install python3-paramiko      # Debian / Ubuntu / WSL
-pip install paramiko                   # elsewhere
+sudo apt install python3-paramiko      
+pip install paramiko                   
 ```
 
 ## Usage
