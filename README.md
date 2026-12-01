@@ -1,4 +1,4 @@
-# JioRouter Factory TX Power Tool
+<h1 align="center">JioRouter Factory TX Power Tool</h1>
 
 Command-line tool to read and patch the **TX power target bytes** in the `Factory` partition of JioRouter AX6000 JIDU6101/JIDU6J01 routers.
 
